@@ -6,7 +6,9 @@ One-sentence statement of the purpose of the repository.
 > Setup checklist, to delete once completed:
 > - [ ] Replace the placeholders in this file
 > - [ ] Complete CITATION.cff (title, authors, repository URL)
-> - [ ] Add the LICENSE file
+> - [ ] Add the LICENSE file, after comparing the conditions of the licenses in the [appendix of Choose a License](https://choosealicense.com/appendix/). Two defaults are suggested, until the organization fixes its policy:
+>   - [MIT](https://choosealicense.com/licenses/mit/), for the code: permits use, modification and redistribution, including commercial, provided that the copyright notice and the license are kept. It excludes liability and warranty.
+>   - [CC BY 4.0](https://choosealicense.com/licenses/cc-by-4.0/), for the documentation and the figures: permits sharing and adaptation, provided that the authors are credited and the changes are indicated. It excludes patent and trademark rights.
 > - [ ] Add the pinned environment specification
 > - [ ] Enable the commit template: git config commit.template .gitmessage
 > - [ ] Set the repository description and topics
