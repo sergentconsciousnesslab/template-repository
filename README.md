@@ -11,6 +11,7 @@ One-sentence statement of the purpose of the repository.
 >   - [CC BY 4.0](https://choosealicense.com/licenses/cc-by-4.0/), for the documentation and the figures: permits sharing and adaptation, provided that the authors are credited and the changes are indicated. It excludes patent and trademark rights.
 > - [ ] Add the pinned environment specification
 > - [ ] Enable the commit template: git config commit.template .gitmessage
+> - [ ] Delete `generate_dummy_data.py` if the project has data of its own; otherwise, run `python generate_dummy_data.py` to write a small EEG dataset to `data/raw/`
 > - [ ] Set the repository description and topics
 > - [ ] State the aim and the contributors of the research project below the title
 > - [ ] Ask an administrator of the organization to connect the repository to the project tracking
