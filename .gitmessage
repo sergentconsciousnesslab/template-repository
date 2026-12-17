@@ -1,15 +1,12 @@
 
 
-# Line 1, above: <type>(<scope>): <summary in the imperative>
-# The summary holds 50 characters at most, the width of this ruler:
+# <type>(<scope>): <summary in the imperative>
 # |----------------------------------------------|
 #
-# After one empty line, the body: what changed and why, wrapped at
-# 72 characters, the width of this ruler:
+# <body: what changed and why>
 # |--------------------------------------------------------------------|
-
-# <footer (optional): ref-keyword followed by issue number>
-# <Closes, | Fixes | Refs> #<ID>
+#
+# <footer (optional): <Closes | Fixes | Refs> #<ID>>
 # e.g. "Closes #12"; "BREAKING CHANGE: <description>"
 
 # Prefixes:
