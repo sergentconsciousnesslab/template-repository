@@ -8,7 +8,6 @@ data/
 
 # Local configuration and credentials
 .env
-*.local
 
 # Operating system and editors
 .DS_Store
