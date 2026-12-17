@@ -22,7 +22,7 @@
 #   style     changes the formatting without affecting behaviour
 #   build     changes the build system, the packaging or the dependencies
 #   config    changes the configuration of a tool, of the automation or of the repository
-#   chore     maintains the repository without touching code, tests or documentation
+#   chore     maintains the repository without changing code, tests or documentation
 #   revert    undoes an earlier commit
 #   merge     merges two branches
 # Comments: lines starting with '#' are ignored by git.
